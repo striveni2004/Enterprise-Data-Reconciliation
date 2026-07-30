@@ -1,0 +1,11 @@
+transaction_id,customer_id,product,amount,date
+1,101,Laptop,55000,03-02-2025
+2,102,Mobile,32000,04-02-2025
+3,101,Mouse,700,05-02-2025
+4,103,Keyboard,1500,06-02-2025
+5,104,Monitor,12000,07-02-2025
+6,105,Printer,8500,08-02-2025
+7,102,Headphones,2500,09-02-2025
+8,104,Webcam,3000,10-02-2025
+9,103,Speaker,4500,11-02-2025
+10,101,USB Drive,900,12-02-2025

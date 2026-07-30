@@ -1,0 +1,11 @@
+customer_id,customer_name,status,transaction_id,product,amount,date,payment_id,payment_method,payment_status,payment_date
+101,Rahul,Gold,1,Laptop,55000,03-02-2025,P001,UPI,Success,03-02-2025
+101,Rahul,Gold,3,Mouse,700,05-02-2025,P003,Debit Card,Success,05-02-2025
+101,Rahul,Gold,10,USB Drive,900,12-02-2025,P010,Credit Card,Success,12-02-2025
+102,Priya,Silver,2,Mobile,32000,04-02-2025,P002,Credit Card,Success,04-02-2025
+102,Priya,Silver,7,Headphones,2500,09-02-2025,P007,Debit Card,Success,09-02-2025
+103,Kiran,Bronze,4,Keyboard,1500,06-02-2025,P004,Net Banking,Success,06-02-2025
+103,Kiran,Bronze,9,Speaker,4500,11-02-2025,P009,Net Banking,Failed,11-02-2025
+104,Anjali,Gold,5,Monitor,12000,07-02-2025,P005,UPI,Success,07-02-2025
+104,Anjali,Gold,8,Webcam,3000,10-02-2025,P008,UPI,Success,10-02-2025
+105,Aman,Silver,6,Printer,8500,08-02-2025,P006,Credit Card,Failed,08-02-2025
